@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Ajoutez l'URL du site une fois le domaine connu, par exemple :
+# Sitemap: https://votre-domaine.com/sitemap.xml
