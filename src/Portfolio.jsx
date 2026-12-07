@@ -835,7 +835,7 @@ function Contact({ reduced }) {
                     href={CONTACT.linkedin}
                     icon={Linkedin}
                     label="LinkedIn"
-                    value="https://www.linkedin.com/in/fredy-miafo-kengne-60933a37a/"
+                    value="fredy-miafo-kengne"
                   />
                 )}
               </div>
