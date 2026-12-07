@@ -19,7 +19,7 @@ import {
 export const CONTACT = {
   email: "miafokengnefredy@gmail.com",
   github: "https://github.com/miafokengnefredy-lang",
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/fredy-miafo-kengne-60933a37a/",
   whatsapp: "https://wa.me/237692336140",
 };
 

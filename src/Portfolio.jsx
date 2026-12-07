@@ -154,7 +154,7 @@ function Nav({ progress }) {
                 F
               </span>
               <span className="font-display text-sm font-semibold tracking-[0.18em]">
-                MKF<span className="text-[var(--amber)]">.</span>
+                MK<span className="text-[var(--amber)]">.</span>
               </span>
             </a>
 
@@ -364,7 +364,7 @@ function Hero({ reduced }) {
               <h1 className="mt-6 font-display text-[clamp(3.8rem,13vw,8rem)] font-semibold leading-[0.9] tracking-tight">
                 Fredy
                 <span className="block font-serifit font-normal italic text-gradient">
-                  MKF
+                  MK
                 </span>
               </h1>
             </Reveal>
@@ -835,7 +835,7 @@ function Contact({ reduced }) {
                     href={CONTACT.linkedin}
                     icon={Linkedin}
                     label="LinkedIn"
-                    value="Profil"
+                    value="https://www.linkedin.com/in/fredy-miafo-kengne-60933a37a/"
                   />
                 )}
               </div>
@@ -856,7 +856,7 @@ function Footer() {
     <footer className="relative border-t border-[var(--line)] px-4 py-8 sm:px-6">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 sm:flex-row">
         <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-[var(--muted)]">
-          © {YEAR} Fredy (MKF) — Conçu &amp; codé à Yaoundé
+          © {YEAR} Fredy (MK) — Conçu &amp; codé à Yaoundé
         </p>
         <div className="flex items-center gap-5">
           <a
